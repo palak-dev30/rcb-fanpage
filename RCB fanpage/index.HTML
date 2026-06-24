@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCB Legacy Portal</title>
+
+    <link rel="stylesheet" href="assets/styles/main.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+
+</head>
+
+
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="media/logo.png" alt="RCB Logo">
+            <h2>RCB Legacy</h2>
+        </div>
+
+        <ul class="list">
+
+            <li><a href="#hall">Hall of Fame</a></li>
+
+            <li><a href="#squad">Squad</a></li>
+
+            <li><a href="#stats">Statistics</a></li>
+
+            <li><a href="#trophies">Victories</a></li>
+
+            <li><a href="#quiz">Quiz</a></li>
+
+        </ul>
+
+        <button id="theme">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </nav>
+
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>PLAY BOLD</h1>
+
+            <p>
+                The official fan experience celebrating the legacy,
+                passion, and unforgettable moments of Royal Challengers Bengaluru.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="primary">
+                    Explore Legacy
+                </button>
+
+                <button class="secondary">
+                    Meet The Squad
+                </button>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div class="card">
+                    <h2>18</h2>
+                    <p>Seasons</p>
+                </div>
+
+                <div class="card">
+                    <h2>280+</h2>
+                    <p>Matches</p>
+                </div>
+
+                <div class="card">
+                    <h2>15M+</h2>
+                    <p>Fans Worldwide</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="hall-of-fame" id="hall">
+
+     <div class="section-heading">
+
+        <h2>RCB Hall of Fame</h2>
+
+        <p>
+            Celebrating the legends who shaped Royal Challengers Bengaluru's legacy.
+        </p>
+
+      </div>
+
+        <div class="hall-container">
+
+
+
+        <div class="legend-card">
+
+            <div class="card-inner">
+
+                <div class="card-front">
+
+                    <img src="media/virat.jpg" alt="Virat Kohli">
+
+                    <h3>Virat Kohli</h3>
+
+                    <p>Top Order Batter</p>
+
+                </div>
+
+                <div class="card-back">
+
+                    <h3>Virat Kohli</h3>
+
+                    <p>Most Runs for RCB</p>
+
+                    <ul>
+                        <li>8000+ IPL Runs</li>
+                        <li>8 IPL Centuries</li>
+                        <li>Orange Cap Winner</li>
+                        <li>RCB Icon Since 2008</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="legend-card">
+
+            <div class="card-inner">
+
+                <div class="card-front">
+
+                    <img src="media/abd.jpg" alt="AB de Villiers">
+
+                    <h3>AB de Villiers</h3> 
+                    <p>Middle Order Batter</p> 
+                </div> 
+                <div class="card-back"> 
+                    <h3>AB de Villiers</h3> 
+                    <p>Mr. 360</p>
+                    <ul> 
+                        <li>4500+ Runs for RCB</li>
+                         <li>Strike Rate 150+</li> 
+                         <li>Most Match Awards</li> 
+                         <li>RCB Legend</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="legend-card">
+
+            <div class="card-inner">
+
+                <div class="card-front">
+
+                    <img src="media/gayle.jpg" alt="Chris Gayle">
+
+                    <h3>Chris Gayle</h3>
+
+                    <p>Opening Batter</p>
+
+                </div>
+
+                <div class="card-back">
+
+                    <h3>Chris Gayle</h3>
+
+                    <p>Universe Boss</p>
+
+                    <ul>
+                       <li>175* Highest IPL Score</li> <li>Fastest IPL Century</li> <li>Most Sixes for RCB</li> <li>Power Hitting Icon</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+
+
+
+<section class="squad-section" id="squad">
+
+    <div class="section-heading">
+
+        <h2>Current Squad 2026</h2>
+
+        <p>Meet the warriors representing RCB this season.</p>
+
+    </div>
+
+    <div class="squad-controls">
+
+        <input
+        type="text"
+        id="searchPlayer"
+        placeholder="Search Player...">
+
+        <select id="roleFilter">
+
+            <option value="all">All Players</option>
+
+            <option value="Batter">Batters</option>
+
+            <option value="Bowler">Bowlers</option>
+
+            <option value="All Rounder">All Rounders</option>
+
+            <option value="Wicket Keeper">Wicket Keepers</option>
+
+        </select>
+
+    </div>
+
+    <div id="squadContainer"></div>
+
+</section>
+
+
+<section class="stats-section" id="stats">
+
+    <div class="section-heading">
+
+        <h2>RCB Statistics Dashboard</h2>
+
+        <p>
+            A visual look into Royal Challengers Bengaluru's greatest numbers.
+        </p>
+
+    </div>
+
+    <div class="stats-cards">
+
+        <div class="record-card">
+            <h3>Most Runs</h3>
+            <h1>8500+</h1>
+            <p>Virat Kohli</p>
+        </div>
+
+        <div class="record-card">
+            <h3>Most Wickets</h3>
+            <h1>140+</h1>
+            <p>Yuzvendra Chahal</p>
+        </div>
+
+        <div class="record-card">
+            <h3>Most Sixes</h3>
+            <h1>250+</h1>
+            <p>Chris Gayle</p>
+        </div>
+
+        <div class="record-card">
+            <h3>Highest Team Score</h3>
+            <h1>263/5</h1>
+            <p>vs Pune Warriors</p>
+        </div>
+
+    </div>
+
+    <div class="charts-grid">
+
+        <div class="chart-box">
+
+            <h3>Top Run Scorers</h3>
+
+            <canvas id="runsChart"></canvas>
+
+        </div>
+
+        <div class="chart-box">
+
+            <h3>Run Contribution</h3>
+
+            <canvas id="contributionChart"></canvas>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="records-section" id="records">
+
+    <div class="section-heading">
+
+        <h2>RCB Franchise Records</h2>
+
+        <p>
+            Historic achievements and unforgettable milestones.
+        </p>
+
+    </div>
+
+    <div class="records-grid">
+
+        <div class="record-box">
+            <h3>Highest Partnership</h3>
+            <h1>229</h1>
+            <p>Kohli & ABD vs Gujarat Lions (2016)</p>
+        </div>
+
+        <div class="record-box">
+            <h3>Fastest Fifty</h3>
+            <h1>17 Balls</h1>
+            <p>Chris Gayle</p>
+        </div>
+
+        <div class="record-box">
+            <h3>Fastest Hundred</h3>
+            <h1>30 Balls</h1>
+            <p>Chris Gayle</p>
+        </div>
+
+        <div class="record-box">
+            <h3>Best Bowling</h3>
+            <h1>5/5</h1>
+            <p>Anil Kumble</p>
+        </div>
+
+        <div class="record-box">
+            <h3>Most Runs In Season</h3>
+            <h1>973</h1>
+            <p>Virat Kohli (2016)</p>
+        </div>
+
+        <div class="record-box">
+            <h3>Most Wickets In Season</h3>
+            <h1>32</h1>
+            <p>Harshal Patel (2021)</p>
+        </div>
+
+        <div class="record-box">
+            <h3>Most POTM Awards</h3>
+            <h1>18</h1>
+            <p>AB de Villiers</p>
+        </div>
+
+        <div class="record-box">
+            <h3>Most Sixes In Season</h3>
+            <h1>59</h1>
+            <p>Chris Gayle</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="trophy-section" id="trophies">
+
+    <div class="section-heading">
+
+        <h2>Trophy Cabinet</h2>
+
+        <p>
+            Celebrating the milestones and achievements of Royal Challengers Bengaluru.
+        </p>
+
+    </div>
+
+    <div class="trophy-container">
+
+        <div class="trophy-card">
+
+            <img src="media/ipl-trophy.jpg" alt="IPL Trophy">
+
+            <h3>IPL Champions</h3>
+
+            <h1>2</h1>
+
+            <p>Champions - 2025 2026</p>
+
+        </div>
+
+        <div class="trophy-card">
+
+            <img src="media/runner-up.png" alt="Runner Up">
+
+            <h3>Runner Up</h3>
+
+            <h1>3</h1>
+
+            <p>2009 • 2011 • 2016</p>
+
+        </div>
+
+        <div class="trophy-card">
+
+            <img src="media/award.png" alt="Awards">
+
+            <h3>Playoff Appearances</h3>
+
+            <h1>10+</h1>
+
+            <p>Consistent Top Franchise</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="stadium-section" id="stadium">
+    
+
+    <div class="section-heading">
+
+        <h2>Home Fortress</h2>
+
+        <p>
+            M. Chinnaswamy Stadium, Bengaluru
+        </p>
+
+    </div>
+
+    <div class="stadium-wrapper">
+
+        <div class="stadium-info">
+
+            <h3>M. Chinnaswamy Stadium</h3>
+
+            <p>
+                The iconic home ground of Royal Challengers Bengaluru,
+                known for its electric atmosphere and high-scoring thrillers.
+            </p>
+
+            <div class="stadium-stats">
+
+                <div class="stadium-stat">
+                    <h4>Location</h4>
+                    <p>Bengaluru</p>
+                </div>
+
+                <div class="stadium-stat">
+                    <h4>Capacity</h4>
+                    <p>40,000+</p>
+                </div>
+
+                <div class="stadium-stat">
+                    <h4>Established</h4>
+                    <p>1969</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="stadium-gallery">
+
+            <img src="media/stadium1.jpg">
+
+            <img src="media/stadium2.jpg">
+
+            <img src="media/stadium3.jpg">
+
+        </div>
+
+    </div>
+
+    <div class="fun-facts">
+
+    <h4>Fun Facts</h4>
+
+    <ul>
+
+        <li>One of IPL's shortest boundaries</li>
+
+        <li>Known as a batting paradise</li>
+
+        <li>Home of Virat Kohli's biggest IPL moments</li>
+
+        <li>Among the loudest crowds in IPL</li>
+
+    </ul>
+
+</div>
+
+</section>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="assets/scripts/players.js"></script>
+<script src="assets/scripts/insights.js"></script>
+
+
+
+</body>
+</html>
+

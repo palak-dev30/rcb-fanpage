@@ -1,0 +1,729 @@
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0d1117;
+    color:white;
+    transition:0.3s;
+}
+
+
+
+/* NAVBAR */
+
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    backdrop-filter:blur(15px);
+    background:rgba(0,0,0,0.4);
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:55px;
+}
+
+.list{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+.list a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+}
+
+.list a:hover{
+    color:#ec1c24;
+}
+
+#theme{
+    background:none;
+    border:none;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.7)
+    ),
+    url('..media/banner.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:90px;
+    color:#ec1c24;
+}
+
+.hero p{
+    font-size:20px;
+    margin:20px 0;
+    line-height:1.6;
+}
+
+.hero-buttons{
+    margin-top:30px;
+}
+
+.primary,
+.secondary{
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    margin:10px;
+    font-size:16px;
+}
+
+.primary{
+    background:#ec1c24;
+    color:white;
+}
+
+.secondary{
+    background:transparent;
+    border:2px solid white;
+    color:white;
+}
+
+.hero-stats{
+    margin-top:50px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(20px);
+    padding:25px;
+    border-radius:20px;
+    width:180px;
+}
+
+.card h2{
+    color:#ec1c24;
+    margin-bottom:10px;
+}
+
+
+/* HALL OF FAME */
+
+.hall-of-fame{
+    padding:100px 8%;
+    background:#111827;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-heading h2{
+    font-size:3rem;
+    color:#ec1c24;
+    margin-bottom:10px;
+}
+
+.section-heading p{
+    color:#d1d5db;
+}
+
+.hall-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.legend-card{
+    width:300px;
+    height:420px;
+    perspective:1000px;
+}
+
+.card-inner{
+    position:relative;
+    width:100%;
+    height:100%;
+    transition:transform 0.8s;
+    transform-style:preserve-3d;
+}
+
+.legend-card:hover .card-inner{
+    transform:rotateY(180deg);
+}
+
+.card-front,
+.card-back{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    border-radius:20px;
+
+    backface-visibility:hidden;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card-front{
+
+    background:#1f2937;
+
+    text-align:center;
+}
+
+.card-front img{
+
+    width:100%;
+    height:300px;
+
+    object-fit:cover;
+}
+
+.card-front h3{
+
+    margin-top:20px;
+    color:white;
+}
+
+.card-front p{
+
+    color:#ec1c24;
+}
+
+.card-back{
+
+    background:linear-gradient(
+    135deg,
+    #ec1c24,
+    #8b0000
+    );
+
+    color:white;
+
+    transform:rotateY(180deg);
+
+    padding:30px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+}
+
+.card-back h3{
+
+    margin-bottom:15px;
+}
+
+.card-back ul{
+
+    margin-top:20px;
+}
+
+.card-back li{
+
+    margin-bottom:12px;
+}
+
+
+/* SQUAD SECTION */
+
+.squad-section{
+    padding:100px 8%;
+    background:#0f172a;
+}
+
+.squad-controls{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-bottom:50px;
+    flex-wrap:wrap;
+}
+
+.squad-controls input,
+.squad-controls select{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    min-width:250px;
+}
+
+#squadContainer{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+}
+
+.player-card{
+
+    background:#1e293b;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:0.4s;
+
+    text-align:center;
+
+    padding-bottom:20px;
+}
+
+.player-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.player-card img{
+
+    width:100%;
+    height:280px;
+
+    object-fit:cover;
+}
+
+.player-card h3{
+
+    margin-top:15px;
+}
+
+.player-card span{
+
+    color:#ec1c24;
+
+    font-weight:600;
+}
+
+.rating{
+
+    margin-top:15px;
+
+    color:gold;
+
+    font-weight:bold;
+}
+
+
+/* STATISTICS */
+
+.stats-section{
+
+    padding:100px 8%;
+    background:#111827;
+}
+
+.stats-cards{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+    margin-bottom:60px;
+}
+
+.record-card{
+
+    background:#1f2937;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:0.4s;
+}
+
+.record-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.record-card h3{
+
+    color:#ec1c24;
+}
+
+.record-card h1{
+
+    margin:15px 0;
+    font-size:2.5rem;
+}
+
+.charts-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(450px,1fr));
+
+    gap:30px;
+}
+
+.chart-box{
+
+    background:#1f2937;
+
+    padding:25px;
+
+    border-radius:20px;
+}
+
+
+
+
+/* RECORDS SECTION */
+
+.records-section{
+
+    padding:100px 8%;
+
+    background:#111827;
+}
+
+.records-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+}
+
+.record-box{
+
+    background:#1f2937;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:0.4s;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.record-box:hover{
+
+    transform:translateY(-10px);
+}
+
+.record-box::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:-100%;
+
+    width:100%;
+    height:100%;
+
+    background:
+    linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.15),
+    transparent
+    );
+
+    transition:0.6s;
+}
+
+.record-box:hover::before{
+
+    left:100%;
+}
+
+.record-box h3{
+
+    color:#ec1c24;
+
+    margin-bottom:15px;
+}
+
+.record-box h1{
+
+    font-size:3rem;
+
+    margin-bottom:15px;
+}
+
+.record-box p{
+
+    color:#d1d5db;
+}
+
+.record-card,
+.chart-box{
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.3);
+
+    transition:0.4s;
+}
+
+.record-card:hover,
+.chart-box:hover{
+
+    box-shadow:
+    0 20px 40px rgba(236,28,36,0.4);
+}
+
+
+/* TROPHY CABINET */
+
+.trophy-section{
+
+    padding:100px 8%;
+
+    background:#0f172a;
+}
+
+.trophy-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+}
+
+.trophy-card{
+
+    background:#1f2937;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:0.4s;
+
+    cursor:pointer;
+}
+
+.trophy-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:
+    0 0 25px rgba(236,28,36,0.5);
+}
+
+.trophy-card img{
+
+    width:120px;
+
+    height:120px;
+
+    object-fit:contain;
+
+    margin-bottom:20px;
+}
+
+.trophy-card h3{
+
+    color:#ec1c24;
+
+    margin-bottom:15px;
+}
+
+.trophy-card h1{
+
+    font-size:3rem;
+
+    margin-bottom:15px;
+}
+
+
+
+/* STADIUM SECTION */
+
+.stadium-section{
+
+    padding:100px 8%;
+
+    background:#111827;
+}
+
+.stadium-wrapper{
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
+}
+
+.stadium-info h3{
+
+    font-size:2.5rem;
+
+    color:#ec1c24;
+
+    margin-bottom:20px;
+}
+
+.stadium-info p{
+
+    line-height:1.8;
+}
+
+.stadium-stats{
+
+    margin-top:30px;
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.stadium-stat{
+
+    background:#1f2937;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    min-width:150px;
+
+    text-align:center;
+}
+
+.stadium-gallery{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:15px;
+}
+
+.stadium-gallery img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    transition:0.4s;
+}
+
+.stadium-gallery img:hover{
+
+    transform:scale(1.05);
+}
+
+
+body{
+
+    cursor:
+    url('../media/bat-cursor.png'),
+    auto;
+}
+
+
+@media(max-width:768px){
+
+    .hall-container{
+
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .legend-card{
+
+        width:90%;
+        max-width:320px;
+    }
+
+}
+
+
+@media(max-width:900px){
+
+    .stadium-wrapper{
+
+        grid-template-columns:1fr;
+    }
+
+}
